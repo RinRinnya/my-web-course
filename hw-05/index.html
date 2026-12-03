@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,37 +13,243 @@
 
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#library">Library</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#newsletter">Newsletter</a></li>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#features">Features</a></li>
+  <li><a href="#pricing">Plans</a></li>
+  <li><a href="#signup">Sign up</a></li>
+</ul>
+        
       </ul>
     </nav>
   </header>
 
   <main>
-    <section id="home">
-      <h1>Your manga journey starts here</h1>
-      <p>Discover new stories, organize your collection and keep track of every chapter.</p>
-      <a href="#library">Explore the library</a>
-    </section>
+    <figure>
+  <img
+    src="images/panelly-hero.jpg"
+    alt="A collection of manga books arranged on a bookshelf"
+  >
+  <figcaption>
+    Your personal manga collection with Panelly.
+  </figcaption>
+</figure>
 
-    <section id="library">
-      <h2>Explore the library</h2>
-      <p>Find your next favorite story.</p>
-    </section>
+    
+<section id="library">
+  <h2>Explore the library</h2>
+  <p>Find your next favorite story.</p>
 
-    <section id="features">
-      <h2>Everything in one place</h2>
-    </section>
+  <article>
+    <h3>Chainsaw Man</h3>
+    <p>Genre: Action, Dark Fantasy</p>
+    <p>A story about devils, hunters and unexpected friendships.</p>
+    <p>Status: Reading</p>
+  </article>
 
-    <section id="newsletter">
-      <h2>Stay updated</h2>
-    </section>
-  </main>
+  <article>
+    <h3>My Dress-Up Darling</h3>
+    <p>Genre: Romance, Slice of Life</p>
+    <p>A story about cosplay, creativity and friendship.</p>
+    <p>Status: Reading</p>
+  </article>
+
+  <article>
+    <h3>Toilet-Bound Hanako-kun</h3>
+    <p>Genre: Supernatural, Mystery</p>
+    <p>A mysterious school legend brings unexpected adventures.</p>
+    <p>Status: Plan to read</p>
+  </article>
+</section>
+
+
+    
+<section id="features">
+  <h2>Everything in one place</h2>
+  <p>
+    Panelly helps you organize your manga collection and enjoy
+    every reading journey.
+  </p>
+
+  <h3>What you can do with Panelly</h3>
+  <ul>
+    <li>Organize your favorite manga series.</li>
+    <li>Track your reading progress.</li>
+    <li>Discover new stories and genres.</li>
+    <li>Create your personal reading wishlist.</li>
+    <li>Keep all your manga information in one place.</li>
+  </ul>
+
+  <h3>How to get started</h3>
+  <ol>
+    <li>Create your personal Panelly account.</li>
+    <li>Add your favorite manga to your library.</li>
+    <li>Track your progress and discover new stories.</li>
+  </ol>
+</section>
+
+
+<section id="pricing">
+  <h2>Choose your Panelly plan</h2>
+  <p>Find the plan that fits your reading habits.</p>
+
+  <table>
+    <caption>Panelly subscription plans</caption>
+
+    <thead>
+      <tr>
+        <th scope="col">Features</th>
+        <th scope="col">Starter</th>
+        <th scope="col">Reader</th>
+        <th scope="col">Collector</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td colspan="4">Plan comparison</td>
+      </tr>
+      <tr>
+        <th scope="row">Manga collection</th>
+        <td>10 series</td>
+        <td>Unlimited</td>
+        <td>Unlimited</td>
+      </tr>
+      <tr>
+        <th scope="row">Reading tracker</th>
+        <td>Basic</td>
+        <td>Advanced</td>
+        <td>Advanced</td>
+      </tr>
+      <tr>
+        <th scope="row">Personal wishlist</th>
+        <td>No</td>
+        <td>Yes</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <th scope="row">Price</th>
+        <td>Free</td>
+        <td>$3 / month</td>
+        <td>$5 / month</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+    
+<section id="signup">
+  <h2>Join the Panelly community</h2>
+  <p>Create your account and start organizing your manga collection.</p>
+
+  <form action="#" method="post">
+    <div>
+      <label for="name">Your name:</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+        required
+      >
+    </div>
+
+    <div>
+      <label for="email">Email address:</label>
+      <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        required
+      >
+    </div>
+
+    <div>
+      <label for="phone">Phone number:</label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="Enter your phone number"
+      >
+    </div>
+
+    <div>
+      <label for="plan">Choose your plan:</label>
+      <select id="plan" name="plan" required>
+        <option value="">Select a plan</option>
+        <option value="starter">Starter</option>
+        <option value="reader">Reader</option>
+        <option value="collector">Collector</option>
+      </select>
+    </div>
+
+    <fieldset>
+      <legend>Notification preference:</legend>
+
+      <input type="radio" id="email-notifications" name="notifications" value="email" checked>
+      <label for="email-notifications">Email</label>
+
+      <input type="radio" id="telegram-notifications" name="notifications" value="telegram">
+      <label for="telegram-notifications">Telegram</label>
+    </fieldset>
+
+    <div>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree to the terms and conditions.</label>
+    </div>
+
+    <div>
+      <label for="message">Your wishes or suggestions:</label>
+      <textarea
+        id="message"
+        name="message"
+        rows="4"
+        placeholder="Write something..."
+      ></textarea>
+    </div>
+
+    <button type="submit">Create account</button>
+  </form>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>What is Panelly?</summary>
+    <p>Panelly is a personal library for organizing and tracking manga.</p>
+  </details>
+
+  <details>
+    <summary>Can I use Panelly for free?</summary>
+    <p>Yes! The Starter plan is free to use.</p>
+  </details>
+
+  <details>
+    <summary>Can I track my reading progress?</summary>
+    <p>Yes! You can keep track of the manga you read.</p>
+  </details>
+</section>
 
   <footer>
-    <p>&copy; 2026 Panelly. All rights reserved.</p>
+    <footer>
+  <p>&copy; 2026 Panelly. All rights reserved.</p>
+
+  <p>
+    Contact us:
+    <a href="mailto:hello@panelly.example">hello@panelly.example</a>
+  </p>
+
+  <nav aria-label="Social media">
+    <ul>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">Pinterest</a></li>
+      <li><a href="#">TikTok</a></li>
+    </ul>
+  </nav>
+</footer>
   </footer>
 </body>
 </html>
