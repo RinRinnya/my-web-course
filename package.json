@@ -1,25 +1,27 @@
 {
   "name": "my-web-course",
   "version": "1.0.0",
-  "description": "",
+  "description": "Домашні завдання курсу «Вивчай» з веб-розробки",
   "main": "index.js",
   "scripts": {
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "info": "echo $npm_package_name@$npm_package_version",
+    "dev": "live-server"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/RinRinnya/my-web-course.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "name",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/RinRinnya/my-web-course/issues"
   },
   "homepage": "https://github.com/RinRinnya/my-web-course#readme",
   "devDependencies": {
+    "live-server": "^1.2.2",
     "prettier": "^3.9.10"
   }
 }
